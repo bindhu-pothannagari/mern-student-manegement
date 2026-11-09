@@ -271,3 +271,4 @@ See [docs/BUGS.md](docs/BUGS.md) for bugs that were found and fixed.
 | Logged out after restarting the server | Expected if the JWT secrets changed. Log in again. |
 | No `preview:` link for emails | Check you are looking at the terminal running the server, and that `SMTP_HOST` is empty. |
 | `git push` fails with "Internal Server Error" | A temporary GitHub problem; run `git push` again. |
+_Last updated: 9 November 2026_
